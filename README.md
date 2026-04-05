@@ -1,0 +1,1 @@
+# -Szwecja---Polska-Analiza-Sebastiana-Szyma-skiego-
